@@ -56,6 +56,3 @@ After training, the script prints the accuracy score on the test set. Typical ac
 - `src/train.py`: The main script that loads data, trains the model, evaluates it, and saves the model.
 - `model.joblib`: The trained Random Forest Classifier model (generated after running `train.py`).
 - `README.md`: This file.
-
-## License
-This project is provided for educational purposes.
